@@ -23,8 +23,8 @@ Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codei
      ![4 md](https://user-images.githubusercontent.com/62320918/79226750-d95bf580-7e99-11ea-8220-fb0faba57b25.PNG)
 
    - Setelah itu buka text editor seperti Visual Studio Code/lainnya untuk membuka folder ****src=>app**** yang berisi 
-     ****app-routing-module.ts****, ****app.component.css****, ****app.component.html****, ****app.component.ts****, dan ****app.module.ts**** dari project
-     buku-alamat
+     ****app-routing-module.ts****, ****app.component.css****, ****app.component.html****, ****app.component.ts****, dan 
+     ****app.module.ts**** dari project buku-alamat
 
      ![5 buka visual code](https://user-images.githubusercontent.com/62320918/79226753-da8d2280-7e99-11ea-99b1-70206a86a6d6.PNG)
 
@@ -54,94 +54,95 @@ Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codei
 
      ![11 tambahan card list icon](https://user-images.githubusercontent.com/62320918/79227176-79198380-7e9a-11ea-8228-48a85ba8a716.PNG)
 
-   - Membuat desain card pada file app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets dengan kode program seperti yang saya blok pada gambar dibawah
+   - Membuat desain card pada file ****app.component.html****. Gambar pada matListAvatar mengarah pada folder src/assets dengan kode program seperti yang saya blok pada gambar dibawah
 
      ![12 avatar](https://user-images.githubusercontent.com/62320918/79227187-7c147400-7e9a-11ea-9635-9bd64dc6b84e.PNG)
 
-   - Menambahkan CSS pada file app.component.css
+   - Menambahkan CSS pada file ****app.component.css****
 
      ![13 container csss](https://user-images.githubusercontent.com/62320918/79227190-7dde3780-7e9a-11ea-90b9-6023b633fe84.PNG)
 
-   - Buka file app.module.ts dan masukkan kode program seperti berikut
+   - Buka file ****app.module.ts**** dan masukkan kode program seperti berikut
 
      ![14 tambhan mat module menu](https://user-images.githubusercontent.com/62320918/79227193-7e76ce00-7e9a-11ea-8457-f98a6f0bb381.PNG)
 
-   - Pada file app.component.html tambahkan kode seperti yang saya blok pada digambar dibawah
+   - Pada file ****app.component.html**** tambahkan kode seperti yang saya blok pada digambar dibawah
 
      ![15 appCompHtml tambahan detail edit delete](https://user-images.githubusercontent.com/62320918/79227197-7f0f6480-7e9a-11ea-9434-122947cf643d.PNG)
 
 5. Dialog Penambahan Alamat
-   - Tambahkan modul MatDialog, MatFormField, dan MatInput pada file app.module.ts
+   - Tambahkan modul ****MatDialog****, ****MatFormField****, dan ****MatInput**** pada file ****app.module.ts****
 
      ![16 pada appmodults tambahan dialog field input](https://user-images.githubusercontent.com/62320918/79227200-7fa7fb00-7e9a-11ea-9458-a42be74ffb14.PNG)
 
-   - Buka cmd (pastikan sudah berada dalam project buku-alamat) dan masukkan perintah ng generate component tambah alamat untuk membuat beberapa file secara otomatis seperti berikut
+   - Buka cmd (pastikan sudah berada dalam project buku-alamat) dan masukkan perintah ****ng generate component**** tambah 
+     alamat untuk membuat beberapa file secara otomatis seperti berikut
 
      ![17 ng generate](https://user-images.githubusercontent.com/62320918/79227204-80d92800-7e9a-11ea-9a7b-22d08bd8283e.PNG)
 
-   - Tambahkan kode baru pada file app.module.ts
+   - Tambahkan kode baru pada file ****app.module.ts****
 
      ![18 entry comp pd modul ts](https://user-images.githubusercontent.com/62320918/79227205-80d92800-7e9a-11ea-9443-7a1871efe6cb.PNG)
 
-   - Pada file tambah-alamat/tambah-alamat.component.html masukkan kode seperti berikut
+   - Pada file ****tambah-alamat/tambah-alamat.component.html**** masukkan kode seperti berikut
 
      ![19 kode html 1](https://user-images.githubusercontent.com/62320918/79227206-820a5500-7e9a-11ea-9777-e00bed6eb2fc.PNG)
 
-   - Tambahkan kode berikut pada file app.component.ts
+   - Tambahkan kode berikut pada file ****app.component.ts****
 
      ![20 menambahkan kode pd app comp ts](https://user-images.githubusercontent.com/62320918/79227209-820a5500-7e9a-11ea-90e9-6093d06fb022.PNG)
 
-   - Menambahkan perintah (click)="tambahAlamat()" pada file app.component.html
+   - Menambahkan perintah ****(click)="tambahAlamat()"**** pada file ****app.component.html****
 
      ![21 tambahan click pd comp html](https://user-images.githubusercontent.com/62320918/79227210-833b8200-7e9a-11ea-9d51-dd74d7eda214.PNG)
      
-     Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT 
-     ditekan.
+     Perintah ****(click)="tambahAlamat()**** adalah trigger untuk memanggil fungsi ****tambahAlamat()**** pada saat 
+     tombol TAMBAH ALAMAT ditekan.
 
 6. Dialog Detail Alamat
-   - Masukkan perintah ng generate component detail-alamat
+   - Masukkan perintah ****ng generate component detail-alamat****
 
-![1 ng generate detail alamat](https://user-images.githubusercontent.com/62320918/80087642-3f86ef00-8510-11ea-8487-2a9f31f15259.PNG)
+     ![1 ng generate detail alamat](https://user-images.githubusercontent.com/62320918/80087642-3f86ef00-8510-11ea-8487-2a9f31f15259.PNG)
 
-   - Pada file detail-alamat.component.html masukkan kode seperti berikut
+   - Pada file ****detail-alamat.component.html**** masukkan kode seperti berikut
 
+     ![2 kode html pd detail alamat comp html](https://user-images.githubusercontent.com/62320918/80087646-40b81c00-8510-11ea-9208-ecc5b98711a3.PNG)
 
-![2 kode html pd detail alamat comp html](https://user-images.githubusercontent.com/62320918/80087646-40b81c00-8510-11ea-9208-ecc5b98711a3.PNG)
+   - Kemudian tambahkan komponen ****DetailAlamatComponent**** pada ****EntryComponents**** pada ****file 
+     app.module.ts****
 
-   - Kemudian tambahkan komponen DetailAlamatComponent pada EntryComponents pada file app.module.ts
+     ![3 tambahan detailalamatcomp pada entryComp pd modul ts](https://user-images.githubusercontent.com/62320918/80087651-4281df80-8510-11ea-96fd-37459de5763c.PNG)
 
-![3 tambahan detailalamatcomp pada entryComp pd modul ts](https://user-images.githubusercontent.com/62320918/80087651-4281df80-8510-11ea-96fd-37459de5763c.PNG)
+   - Lalu tambahkan juga komponen ****DetailAlamatComponent**** pada ****app.component.ts**** dan buat juga fungsi untuk 
+     membuka dialog seperti berikut
 
-   - Lalu tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog 
-     seperti berikut
+     ![4 tambahan komponen detailalamatcomp pada comp ts](https://user-images.githubusercontent.com/62320918/80087652-4281df80-8510-11ea-8ecc-353c0c71780e.PNG)
 
-![4 tambahan komponen detailalamatcomp pada comp ts](https://user-images.githubusercontent.com/62320918/80087652-4281df80-8510-11ea-8ecc-353c0c71780e.PNG)
+   - Kemudian memanggil fungsi ****detailAlamat()**** melalui tombol DETAIL pada list menu
 
-   - Kemudian memanggil fungsi detailAlamat() melalui tombol DETAIL pada list menu
-
-![5 panggil fungsi detail alamat pd app comp html](https://user-images.githubusercontent.com/62320918/80087655-431a7600-8510-11ea-8e44-8bbf7f7a13f7.PNG)
+     ![5 panggil fungsi detail alamat pd app comp html](https://user-images.githubusercontent.com/62320918/80087655-431a7600-8510-11ea-8e44-8bbf7f7a13f7.PNG)
 
 7. Membuat Dialog Konfirmasi Hapus Data
-   - Masukkan perintah ng g c dialog-konfirmasi untuk membuat komponen dialog-konfirmasi
+   - Masukkan perintah ****ng g c dialog-konfirmasi**** untuk membuat komponen dialog-konfirmasi
 
-![6 ng dialog konfirmasi - Copy](https://user-images.githubusercontent.com/62320918/80087659-444ba300-8510-11ea-9d38-820d7bfd5d9a.PNG)
+     ![6 ng dialog konfirmasi - Copy](https://user-images.githubusercontent.com/62320918/80087659-444ba300-8510-11ea-9d38-820d7bfd5d9a.PNG)
 
-   - Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts
+   - Menambahkan ****DialogKonfirmasiComponent**** pada atribut ****entryComponents**** pada file ****app.module.ts****
 
-![7 tambahan diaog konf comp pd entry](https://user-images.githubusercontent.com/62320918/80087661-444ba300-8510-11ea-8af8-81eb3345379f.PNG)
+     ![7 tambahan diaog konf comp pd entry](https://user-images.githubusercontent.com/62320918/80087661-444ba300-8510-11ea-8af8-81eb3345379f.PNG)
 
-   - Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog
+   - Import komponen ****DialogKonfirmasiComponent**** pada ****app.component.ts**** dan tambahkan fungsi untuk 
+     menampilkan dialog
 
-![8 import komp dialogkonfComp pd app comp ts](https://user-images.githubusercontent.com/62320918/80087663-44e43980-8510-11ea-8c7f-b62a49ae8c2e.PNG)
+     ![8 import komp dialogkonfComp pd app comp ts](https://user-images.githubusercontent.com/62320918/80087663-44e43980-8510-11ea-8c7f-b62a49ae8c2e.PNG)
 
-   - Tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html seperti berikut
+   - Tambahkan kode HTML pada file ****dialog-konfirmasi/dialog-konfirmasi.html**** seperti berikut
 
-![9 kode html pd dialod konf html](https://user-images.githubusercontent.com/62320918/80087667-457cd000-8510-11ea-989a-6f512652ac42.PNG)
+     ![9 kode html pd dialod konf html](https://user-images.githubusercontent.com/62320918/80087667-457cd000-8510-11ea-989a-6f512652ac42.PNG)
 
-   - Tambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna 
-     menekan tombol Ya, Hapus!
+   - Tambahkan fungsi ****konfirmasi()**** pada dialog****-konfirmasi/dialog-konfirmasi.ts**** untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!
 
-![10](https://user-images.githubusercontent.com/62320918/80087668-46156680-8510-11ea-8cf1-9e2a4c3345a5.PNG)
+     ![10](https://user-images.githubusercontent.com/62320918/80087668-46156680-8510-11ea-8cf1-9e2a4c3345a5.PNG)
 
 
 
