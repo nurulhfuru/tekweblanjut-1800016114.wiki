@@ -144,8 +144,60 @@ Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codei
 
      ![10](https://user-images.githubusercontent.com/62320918/80087668-46156680-8510-11ea-8cf1-9e2a4c3345a5.PNG)
 
+8. Membuat API menggunakan Codeigniter
+   - Instalasi Codeigniter, framework PHP yang digunakan untuk membuat API adalah Codeigniter. Unduh file dari repositori 
+     github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs 
+     pada XAMPP. Ubah nama folder menjadi rest-api. Pastikan file dalam folder htdods seperti gambar berikut
+     
+     Dan file dalam folder rest-api seperti gambar berikut
+   - Setelah itu memasang modul HTTP pada app.module.ts seperti kode berikut
+   - Masukkan perintah ng g service api pada cmd untuk membuat api.service.ts
+   - Tuliskan kode berikut pada file api.service.ts
+   - Membuat fungsi pada api.service.ts
+   - Tambahkan kode berikut ini pada file app.component.ts
+   - Jalankan aplikasi Angular dan periksa halaman console pada browser. Lihat bagian Network, jika terdapat keterangan OK 
+maka permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memperoleh response dari server sesuai dengan yang diharapkan
 
+9. Menampilkan Data Server
+   - Membuat Mysql database. Buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat
+   - Masukkan perintah INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
+   - Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database
+   - Buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter
 
+10. Menampilkan Data pada Aplikasi Angular
+   - Update file api.service.ts
+   - Update file app.component.ts
+   - Jalankan aplikasi Angular dan periksa apakah data alamat yang disediakan oleh API Codeigniter sudah tesedia dengan memeriksa Network pada Browser
+   - Update file app.component.html
+   - Maka tampilan data yang berhasil diambil dari server seperti berikut
+
+11. Menambahkan Data Baru
+   - Tambahkan kode seperti berikut pada file api.service.ts
+   - Tambahkan kode pada file tambah-alamat.component.ts
+   - Tambahkan kode pada file tambah-alamat.component.html
+   - Tambahkan modul Form pada app.module.ts dengan kode seperti berikut
+   - Buka file app.component.ts dan sesuaikan kode seperti berikut
+
+12. Menampilkan Data
+   - Sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html
+   - Tambahkan kode pada file app.component.ts
+   - Tambahkan kode pada file detail-alamat.component.ts
+   - Tambahkan kode pada file detail-alamat.component.html
+
+13. Memperbarui Data
+   - Buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item))
+   - Sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut
+   - Sesuaikan kode pada file tambah-alamat.component.ts seperti berikut
+   - Sesuaikan kode pada app.component.ts seperti berikut
+
+14. Menghapus Data
+   - Buka app.component.ts dan sesuaikan kode seperti bebrikut
+   - Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data
+
+15. Mendistribusikan Aplikasi ke Website
+   - Masukkan perintah ng build --base-href ./ agar dapat dijalankan pada browser
+   - Perintah tersebut akan menciptakan folder dist pada proyek Angular
+   - Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Maka tampilannya seperti berikut
 
 
 
