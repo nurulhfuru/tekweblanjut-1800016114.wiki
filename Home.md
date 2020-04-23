@@ -1,0 +1,111 @@
+Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codeigniter adalah sebagai berikut :
+1. Memulai Angular
+   - Buka cmd dengan menekan ****win+r****. Pastikan Anda telah menginstal angular. Kemudian masukkan perintah ****ng new 
+     buku-alamat****
+     untuk membuat project baru. Perintah tersebut akan menghasilkan output ****"Would you like to add Angular 
+     routing?"**** maka pilih ****y****. Dan untuk ****"Which stylesheet format would you like to use?"**** pilih 
+     ****CSS****
+
+     ![1 ng new buku alamat](https://user-images.githubusercontent.com/62320918/79226732-d3661480-7e99-11ea-9504-29766f5b3fd2.PNG)
+
+   - Setelah itu masuk ke project yang telah dibuat dengan perintah ****cd buku-alamat****, lalu ****ng serve****
+
+     ![2 cd, ng serve](https://user-images.githubusercontent.com/62320918/79226742-d7923200-7e99-11ea-882a-f4de5d710f72.PNG)
+
+   - Kemudian buka ****http://localhost:4200/****, maka tampilannya seperti berikut
+
+     ![3 localhost](https://user-images.githubusercontent.com/62320918/79226747-d8c35f00-7e99-11ea-963d-3dc3c53d6a99.PNG)
+
+2. Memasang Template
+   - Untuk memasukkan Material Design kedalam project angular masukkan perintah ****ng add @angular/material****. Lalu 
+     pilih tema yang ada sesuai dengan yang diinginkan
+
+     ![4 md](https://user-images.githubusercontent.com/62320918/79226750-d95bf580-7e99-11ea-8220-fb0faba57b25.PNG)
+
+   - Setelah itu buka text editor seperti Visual Studio Code/lainnya untuk membuka folder ****src=>app**** yang berisi 
+     ****app-routing-module.ts****, ****app.component.css****, ****app.component.html****, ****app.component.ts****, dan ****app.module.ts**** dari project
+     buku-alamat
+
+     ![5 buka visual code](https://user-images.githubusercontent.com/62320918/79226753-da8d2280-7e99-11ea-99b1-70206a86a6d6.PNG)
+
+   - Kemudian buka file ****app.module.ts**** dan masukkan kode program seperti berikut
+
+     ![6 kode pertama](https://user-images.githubusercontent.com/62320918/79226756-db25b900-7e99-11ea-8c0c-3d9b9dba5a2b.PNG)
+
+   - Memasukkan komponen desain pada file ****app.component.html****
+
+     ![7 appcomp html](https://user-images.githubusercontent.com/62320918/79226758-dbbe4f80-7e99-11ea-846a-f6fb8172b604.PNG)
+
+3. Membuat Toolbar
+   - Tambahkan CSS pada file ****app.component.css****
+
+     ![8 app comp css](https://user-images.githubusercontent.com/62320918/79226760-dc56e600-7e99-11ea-8975-6097246630a1.PNG)
+
+   - Tambahkan modul komponen Button pada ****app.module.ts****
+
+     ![9 tambahan button](https://user-images.githubusercontent.com/62320918/79226761-dcef7c80-7e99-11ea-9001-5474909dd129.PNG)
+
+   - Tambahkan button pada ****app.component.html****
+
+     ![10 fgnfgh](https://user-images.githubusercontent.com/62320918/79226765-deb94000-7e99-11ea-8866-a4127bb2e6dd.PNG)
+
+4. Membuat Card Daftar Alamat
+   - Memasukkan komponen ****Card****, ****List****, dan ****Icon**** kedalam file ****app.module.ts****
+
+     ![11 tambahan card list icon](https://user-images.githubusercontent.com/62320918/79227176-79198380-7e9a-11ea-8228-48a85ba8a716.PNG)
+
+   - Membuat desain card pada file app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets dengan kode program seperti yang saya blok pada gambar dibawah
+
+     ![12 avatar](https://user-images.githubusercontent.com/62320918/79227187-7c147400-7e9a-11ea-9635-9bd64dc6b84e.PNG)
+
+   - Menambahkan CSS pada file app.component.css
+
+     ![13 container csss](https://user-images.githubusercontent.com/62320918/79227190-7dde3780-7e9a-11ea-90b9-6023b633fe84.PNG)
+
+   - Buka file app.module.ts dan masukkan kode program seperti berikut
+
+     ![14 tambhan mat module menu](https://user-images.githubusercontent.com/62320918/79227193-7e76ce00-7e9a-11ea-8457-f98a6f0bb381.PNG)
+
+   - Pada file app.component.html tambahkan kode seperti yang saya blok pada digambar dibawah
+
+     ![15 appCompHtml tambahan detail edit delete](https://user-images.githubusercontent.com/62320918/79227197-7f0f6480-7e9a-11ea-9434-122947cf643d.PNG)
+
+5. Dialog Penambahan Alamat
+   - Tambahkan modul MatDialog, MatFormField, dan MatInput pada file app.module.ts
+
+     ![16 pada appmodults tambahan dialog field input](https://user-images.githubusercontent.com/62320918/79227200-7fa7fb00-7e9a-11ea-9458-a42be74ffb14.PNG)
+
+   - Buka cmd (pastikan sudah berada dalam project buku-alamat) dan masukkan perintah ng generate component tambah alamat untuk membuat beberapa file secara otomatis seperti berikut
+
+     ![17 ng generate](https://user-images.githubusercontent.com/62320918/79227204-80d92800-7e9a-11ea-9a7b-22d08bd8283e.PNG)
+
+   - Tambahkan kode baru pada file app.module.ts
+
+     ![18 entry comp pd modul ts](https://user-images.githubusercontent.com/62320918/79227205-80d92800-7e9a-11ea-9443-7a1871efe6cb.PNG)
+
+   - Pada file tambah-alamat/tambah-alamat.component.html masukkan kode seperti berikut
+
+     ![19 kode html 1](https://user-images.githubusercontent.com/62320918/79227206-820a5500-7e9a-11ea-9777-e00bed6eb2fc.PNG)
+
+   - Tambahkan kode berikut pada file app.component.ts
+
+     ![20 menambahkan kode pd app comp ts](https://user-images.githubusercontent.com/62320918/79227209-820a5500-7e9a-11ea-90e9-6093d06fb022.PNG)
+
+   - Menambahkan perintah (click)="tambahAlamat()" pada file app.component.html
+
+     ![21 tambahan click pd comp html](https://user-images.githubusercontent.com/62320918/79227210-833b8200-7e9a-11ea-9d51-dd74d7eda214.PNG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
