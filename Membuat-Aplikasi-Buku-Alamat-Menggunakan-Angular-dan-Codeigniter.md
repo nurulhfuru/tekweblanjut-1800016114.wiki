@@ -94,7 +94,25 @@ Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codei
    - Menambahkan perintah (click)="tambahAlamat()" pada file app.component.html
 
      ![21 tambahan click pd comp html](https://user-images.githubusercontent.com/62320918/79227210-833b8200-7e9a-11ea-9d51-dd74d7eda214.PNG)
+     
+     Perintah (click)="tambahAlamat() adalah trigger untuk memanggil fungsi tambahAlamat() pada saat tombol TAMBAH ALAMAT 
+     ditekan.
 
+6. Dialog Detail Alamat
+   - Masukkan perintah ng generate component detail-alamat
+   - Pada file detail-alamat.component.html masukkan kode seperti berikut
+   - Kemudian tambahkan komponen DetailAlamatComponent pada EntryComponents pada file app.module.ts
+   - Lalu tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog 
+     seperti berikut
+   - Kemudian memanggil fungsi detailAlamat() melalui tombol DETAIL pada list menu
+
+7. Membuat Dialog Konfirmasi Hapus Data
+   - Masukkan perintah ng g c dialog-konfirmasi untuk membuat komponen dialog-konfirmasi
+   - Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts
+   - Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog
+   - Tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html seperti berikut
+   - Tambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna 
+     menekan tombol Ya, Hapus!
 
 
 
