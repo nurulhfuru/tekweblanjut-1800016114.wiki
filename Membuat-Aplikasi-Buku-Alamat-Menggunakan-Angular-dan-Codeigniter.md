@@ -149,17 +149,43 @@ Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codei
      github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs 
      pada XAMPP. Ubah nama folder menjadi rest-api. Pastikan file dalam folder htdods seperti gambar berikut
      
+![1 file dalam htdocs](https://user-images.githubusercontent.com/62320918/80096343-461c6300-851e-11ea-907b-e7ac6b669fe5.PNG)
+
      Dan file dalam folder rest-api seperti gambar berikut
+
+![2 file dalam rest api](https://user-images.githubusercontent.com/62320918/80096347-47e62680-851e-11ea-8301-0683b828d220.PNG)
+
    - Setelah itu memasang modul HTTP pada app.module.ts seperti kode berikut
+
+![3 memasang modul HTTP pd app modul ts](https://user-images.githubusercontent.com/62320918/80096349-47e62680-851e-11ea-99fd-9e6ec44156ed.PNG)
+
    - Masukkan perintah ng g service api pada cmd untuk membuat api.service.ts
+
+
+![4 ng servis api](https://user-images.githubusercontent.com/62320918/80096351-49175380-851e-11ea-8d38-ac787789001b.PNG)
+
    - Tuliskan kode berikut pada file api.service.ts
+
+![5 fungsi pd api servis ts](https://user-images.githubusercontent.com/62320918/80096352-49175380-851e-11ea-80a9-8e6dae2a9a4f.PNG)
+
    - Membuat fungsi pada api.service.ts
+
+![6 memanggil data pd server pd app comp ts](https://user-images.githubusercontent.com/62320918/80096353-49afea00-851e-11ea-8c2c-6ea99cd3aad2.PNG)
+
    - Tambahkan kode berikut ini pada file app.component.ts
+
+![7 Status OK](https://user-images.githubusercontent.com/62320918/80096355-4a488080-851e-11ea-9fd2-33447abe00a1.PNG)
+
    - Jalankan aplikasi Angular dan periksa halaman console pada browser. Lihat bagian Network, jika terdapat keterangan OK 
 maka permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memperoleh response dari server sesuai dengan yang diharapkan
 
+![8 buat table alamat, dan isi seperti berikut new](https://user-images.githubusercontent.com/62320918/80096356-4ae11700-851e-11ea-937f-5cbf833125ca.PNG)
+
 9. Menampilkan Data Server
    - Membuat Mysql database. Buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat
+
+![9 insert into alamat](https://user-images.githubusercontent.com/62320918/80096357-4b79ad80-851e-11ea-9ac0-0c1795d8ce9b.PNG)
+
    - Masukkan perintah INSERT INTO `alamat` (`id`, `nama`, `hp`, `email`, `alamat`, `kota`, `propinsi`,`kodepos`) VALUES (NULL, 'Hasanuddin', '0868393826', 'hasanudin@gmail.com', 'Jl. Kenangan No. 66 Umbulharjo', 'Yogyakarta', 'DIY','23456');
    - Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database
    - Buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter
@@ -207,6 +233,21 @@ maka permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memper
 
 
 
+
+
+
+
+
+
+
+
+![10 buka file database php](https://user-images.githubusercontent.com/62320918/80096359-4c124400-851e-11ea-95f2-036b5c2f95e2.PNG)
+![11 buka file api php](https://user-images.githubusercontent.com/62320918/80096360-4c124400-851e-11ea-8ec6-efa222da1e7d.PNG)
+![12 pertama update file api srvis ts](https://user-images.githubusercontent.com/62320918/80096362-4caada80-851e-11ea-9338-a74ea6e0767f.PNG)
+![13 kedua update file app compts](https://user-images.githubusercontent.com/62320918/80096363-4d437100-851e-11ea-8428-e8f65a1dcb4a.PNG)
+![14  buka bku alamat dan periksa di network (baca)](https://user-images.githubusercontent.com/62320918/80096364-4ddc0780-851e-11ea-80d1-e7ac52725836.PNG)
+![15 ketiga update file app comp html](https://user-images.githubusercontent.com/62320918/80096366-4ddc0780-851e-11ea-858a-76d9bf3e9379.PNG)
+![16 data akan tampil pd list yg sdh dibuat](https://user-images.githubusercontent.com/62320918/80096367-4e749e00-851e-11ea-94a5-1b947946d30f.PNG)
 
 
 
