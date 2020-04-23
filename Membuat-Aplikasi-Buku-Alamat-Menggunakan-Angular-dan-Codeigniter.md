@@ -220,62 +220,73 @@ maka permintaan data dari aplikasi Angular sudah berjalan dengan baik dan memper
 
 11. Menambahkan Data Baru
    - Tambahkan kode seperti berikut pada file api.service.ts
+
+![1 buka kembali api servis ts](https://user-images.githubusercontent.com/62320918/80097517-4b7aad00-8520-11ea-8b2c-219964f3dd15.PNG)
+
    - Tambahkan kode pada file tambah-alamat.component.ts
+
+![2 buka file tambah alamat comp ts](https://user-images.githubusercontent.com/62320918/80097524-4cabda00-8520-11ea-8ee1-fa4e49991ebc.PNG)
+
    - Tambahkan kode pada file tambah-alamat.component.html
+![3 buka file tambah alamat comp html](https://user-images.githubusercontent.com/62320918/80097527-4ddd0700-8520-11ea-9a07-01f7488da442.PNG)
+![3 buka file tambah alamat comp html (lanjutan)](https://user-images.githubusercontent.com/62320918/80097526-4ddd0700-8520-11ea-990f-ab079292ebc3.PNG)
+
    - Tambahkan modul Form pada app.module.ts dengan kode seperti berikut
+
+![4 tambahkan modul form pd app modul ts](https://user-images.githubusercontent.com/62320918/80097528-4e759d80-8520-11ea-9ae9-171dbb06a834.PNG)
+
    - Buka file app.component.ts dan sesuaikan kode seperti berikut
+
+![5 file app comp ts sesuaikan kode mjd spt dibawah](https://user-images.githubusercontent.com/62320918/80097529-4f0e3400-8520-11ea-8707-526fd98645ba.PNG)
 
 12. Menampilkan Data
    - Sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html
+
+![1](https://user-images.githubusercontent.com/62320918/80097562-59303280-8520-11ea-9c05-11b5b0adb548.PNG)
+
    - Tambahkan kode pada file app.component.ts
+
+![2](https://user-images.githubusercontent.com/62320918/80097565-59c8c900-8520-11ea-86ed-969d52cb6900.PNG)
+
    - Tambahkan kode pada file detail-alamat.component.ts
+
+![3](https://user-images.githubusercontent.com/62320918/80097567-5a615f80-8520-11ea-960e-dcfbb4a13951.PNG)
+
    - Tambahkan kode pada file detail-alamat.component.html
+
+![4](https://user-images.githubusercontent.com/62320918/80097570-5af9f600-8520-11ea-97d5-e4d267320705.PNG)
 
 13. Memperbarui Data
    - Buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item))
+
+![1](https://user-images.githubusercontent.com/62320918/80097603-69481200-8520-11ea-9d39-4b14f91bb5f9.PNG)
+
    - Sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut
+
+![2](https://user-images.githubusercontent.com/62320918/80097606-6a793f00-8520-11ea-97f6-61bd747827eb.PNG)
+
    - Sesuaikan kode pada file tambah-alamat.component.ts seperti berikut
+
+![3](https://user-images.githubusercontent.com/62320918/80097610-6b11d580-8520-11ea-8290-5108c047eace.PNG)
+
    - Sesuaikan kode pada app.component.ts seperti berikut
+
+![4](https://user-images.githubusercontent.com/62320918/80097613-6baa6c00-8520-11ea-8478-42bc95a4bbe3.PNG)
 
 14. Menghapus Data
    - Buka app.component.ts dan sesuaikan kode seperti bebrikut
+
+![1](https://user-images.githubusercontent.com/62320918/80097662-8086ff80-8520-11ea-98bc-c9cf1538e447.PNG)
+
    - Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data
 
+![2](https://user-images.githubusercontent.com/62320918/80097663-81b82c80-8520-11ea-9936-cb314acce405.PNG)
+
 15. Mendistribusikan Aplikasi ke Website
-   - Masukkan perintah ng build --base-href ./ agar dapat dijalankan pada browser
-   - Perintah tersebut akan menciptakan folder dist pada proyek Angular
-   - Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Maka tampilannya seperti berikut
+   - Masukkan perintah ng build --base-href ./ agar dapat dijalankan pada browser. Perintah tersebut akan menciptakan folder dist pada proyek Angular
 
+![file pd dist](https://user-images.githubusercontent.com/62320918/80097672-87157700-8520-11ea-8da3-e0349f329c4b.PNG)
 
+   - Kemudian pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Maka tampilannya seperti berikut
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![jadi deh](https://user-images.githubusercontent.com/62320918/80097675-87ae0d80-8520-11ea-8074-87257086de3f.PNG)
