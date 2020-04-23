@@ -140,8 +140,8 @@ Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codei
 
      ![9 kode html pd dialod konf html](https://user-images.githubusercontent.com/62320918/80087667-457cd000-8510-11ea-989a-6f512652ac42.PNG)
 
-   - Tambahkan fungsi ****konfirmasi()**** pada dialog****-konfirmasi/dialog-konfirmasi.ts**** untuk memberikan nilai true 
-     saat pengguna menekan tombol Ya, Hapus!
+   - Tambahkan fungsi ****konfirmasi()**** pada dialog ****-konfirmasi/dialog-konfirmasi.ts**** untuk memberikan nilai 
+     true saat pengguna menekan tombol Ya, Hapus!
 
      ![10](https://user-images.githubusercontent.com/62320918/80087668-46156680-8510-11ea-8cf1-9e2a4c3345a5.PNG)
 
@@ -180,7 +180,7 @@ Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codei
      ![7 Status OK](https://user-images.githubusercontent.com/62320918/80096355-4a488080-851e-11ea-9fd2-33447abe00a1.PNG)
 
 9. Menampilkan Data Server
-   - Membuat Mysql database. Buatlah data dummy pada Mysql database. Buka aplikasi ****Phpmyadmin ****melalui browser 
+   - Membuat Mysql database. Buatlah data dummy pada Mysql database. Buka aplikasi ****Phpmyadmin**** melalui browser 
      dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat
 
      ![8 buat table alamat, dan isi seperti berikut new](https://user-images.githubusercontent.com/62320918/80096356-4ae11700-851e-11ea-937f-5cbf833125ca.PNG)
