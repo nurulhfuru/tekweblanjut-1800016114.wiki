@@ -100,19 +100,56 @@ Langkah-langkah dalam membuat aplikasi buku alamat menggunakan angular dan codei
 
 6. Dialog Detail Alamat
    - Masukkan perintah ng generate component detail-alamat
+
+![1 ng generate detail alamat](https://user-images.githubusercontent.com/62320918/80087642-3f86ef00-8510-11ea-8487-2a9f31f15259.PNG)
+
    - Pada file detail-alamat.component.html masukkan kode seperti berikut
+
+
+![2 kode html pd detail alamat comp html](https://user-images.githubusercontent.com/62320918/80087646-40b81c00-8510-11ea-9208-ecc5b98711a3.PNG)
+
    - Kemudian tambahkan komponen DetailAlamatComponent pada EntryComponents pada file app.module.ts
+
+![3 tambahan detailalamatcomp pada entryComp pd modul ts](https://user-images.githubusercontent.com/62320918/80087651-4281df80-8510-11ea-96fd-37459de5763c.PNG)
+
    - Lalu tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog 
      seperti berikut
+
+![4 tambahan komponen detailalamatcomp pada comp ts](https://user-images.githubusercontent.com/62320918/80087652-4281df80-8510-11ea-8ecc-353c0c71780e.PNG)
+
    - Kemudian memanggil fungsi detailAlamat() melalui tombol DETAIL pada list menu
+
+![5 panggil fungsi detail alamat pd app comp html](https://user-images.githubusercontent.com/62320918/80087655-431a7600-8510-11ea-8e44-8bbf7f7a13f7.PNG)
 
 7. Membuat Dialog Konfirmasi Hapus Data
    - Masukkan perintah ng g c dialog-konfirmasi untuk membuat komponen dialog-konfirmasi
+
+![6 ng dialog konfirmasi - Copy](https://user-images.githubusercontent.com/62320918/80087659-444ba300-8510-11ea-9d38-820d7bfd5d9a.PNG)
+
    - Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts
+
+![7 tambahan diaog konf comp pd entry](https://user-images.githubusercontent.com/62320918/80087661-444ba300-8510-11ea-8af8-81eb3345379f.PNG)
+
    - Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog
+
+![8 import komp dialogkonfComp pd app comp ts](https://user-images.githubusercontent.com/62320918/80087663-44e43980-8510-11ea-8c7f-b62a49ae8c2e.PNG)
+
    - Tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html seperti berikut
+
+![9 kode html pd dialod konf html](https://user-images.githubusercontent.com/62320918/80087667-457cd000-8510-11ea-989a-6f512652ac42.PNG)
+
    - Tambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna 
      menekan tombol Ya, Hapus!
+
+![10](https://user-images.githubusercontent.com/62320918/80087668-46156680-8510-11ea-8cf1-9e2a4c3345a5.PNG)
+
+
+
+
+
+
+
+
 
 
 
